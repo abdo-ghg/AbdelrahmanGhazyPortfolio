@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="g2" cx="80%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#dc143c" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" rx="24" fill="#09090b"/>
+  <rect width="800" height="500" rx="24" fill="url(#g2)"/>
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <path d="M0 100 H800 M0 200 H800 M0 300 H800 M0 400 H800 M160 0 V500 M320 0 V500 M480 0 V500 M640 0 V500"/>
+  </g>
+  <text x="48" y="72" fill="#fb7185" font-family="ui-monospace,monospace" font-size="15" font-weight="600" letter-spacing="2">DEPI CAPSTONE PROJECT · FINTECH AI PLATFORM</text>
+  <text x="48" y="122" fill="#ffffff" font-family="system-ui,sans-serif" font-size="40" font-weight="700">FinPulse</text>
+  <text x="48" y="154" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="18">ChromaDB + TF-IDF Hybrid RAG · Gemini Agent · HITL · Next.js 14</text>
+  <g transform="translate(48, 206)">
+    <rect x="0" y="0" width="335" height="106" rx="16" fill="#18181b" stroke="#dc143c" stroke-opacity="0.5"/>
+    <text x="22" y="38" fill="#ffffff" font-family="system-ui,sans-serif" font-size="17" font-weight="600">Hybrid RAG + Security Layer</text>
+    <text x="22" y="64" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="13">ChromaDB Dense + TF-IDF Sparse Retrieval</text>
+    <text x="22" y="86" fill="#fb7185" font-family="ui-monospace,monospace" font-size="12">Prompt Injection Guardrails · Tenant Isolation</text>
+
+    <rect x="365" y="0" width="339" height="106" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="387" y="38" fill="#ffffff" font-family="system-ui,sans-serif" font-size="17" font-weight="600">Deterministic Financial Engine</text>
+    <text x="387" y="64" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="13">Python Decimal Installment &amp; Profit Forecasting</text>
+    <text x="387" y="86" fill="#a1a1aa" font-family="ui-monospace,monospace" font-size="12">FastAPI · SQLAlchemy · Bilingual AR/EN UI</text>
+  </g>
+  <g transform="translate(48, 342)">
+    <rect x="0" y="0" width="215" height="92" rx="16" fill="#18181b" stroke="#dc143c" stroke-opacity="0.35"/>
+    <text x="20" y="36" fill="#fb7185" font-family="system-ui,sans-serif" font-size="26" font-weight="700">23 / 23</text>
+    <text x="20" y="64" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="13">Automated Pytest Passing</text>
+    <rect x="242" y="0" width="215" height="92" rx="16" fill="#18181b" stroke="#dc143c" stroke-opacity="0.35"/>
+    <text x="262" y="36" fill="#fb7185" font-family="system-ui,sans-serif" font-size="26" font-weight="700">AR / EN</text>
+    <text x="262" y="64" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="13">Bilingual Dark/Light UI</text>
+    <rect x="484" y="0" width="220" height="92" rx="16" fill="#18181b" stroke="#dc143c" stroke-opacity="0.35"/>
+    <text x="504" y="36" fill="#fb7185" font-family="system-ui,sans-serif" font-size="26" font-weight="700">HITL Gate</text>
+    <text x="504" y="64" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="13">Human-in-the-Loop Review</text>
+  </g>
+</svg>

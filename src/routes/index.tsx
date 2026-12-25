@@ -10,10 +10,12 @@ import { Education } from "../components/portfolio/Education";
 import { Gallery } from "../components/portfolio/Gallery";
 import { Contact } from "../components/portfolio/Contact";
 import { Footer } from "../components/portfolio/Footer";
+import { DigitalTwin } from "../components/portfolio/DigitalTwin";
 
+const SITE_URL = "https://abdelrahmanghazy.tech/";
 const SITE_TITLE = "Abdelrahman Bakr Ghazy — AI & ML Engineer";
 const SITE_DESCRIPTION =
-  "Portfolio of Abdelrahman Bakr Ghazy — AI Engineer, Machine Learning Engineer, Data Scientist, and Software Engineer. Building AI systems, LLM-powered applications, and data-driven products.";
+  "Portfolio of Abdelrahman Bakr Ghazy — AI Engineer, Multi-Agent & LLM Systems Researcher, IEEE AI & ML Committee Head, and Kaggle 1st Place winner.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -27,12 +29,12 @@ export const Route = createFileRoute("/")({
       },
       { property: "og:title", content: SITE_TITLE },
       { property: "og:description", content: SITE_DESCRIPTION },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: SITE_URL },
       { property: "og:site_name", content: "Abdelrahman Bakr Ghazy" },
       { name: "twitter:title", content: SITE_TITLE },
       { name: "twitter:description", content: SITE_DESCRIPTION },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: SITE_URL }],
     scripts: [
       {
         type: "application/ld+json",
@@ -80,6 +82,7 @@ function Index() {
       <Gallery />
       <Contact />
       <Footer />
+      <DigitalTwin />
     </main>
   );
 }

@@ -1,11 +1,13 @@
 import { ACHIEVEMENTS, CERTIFICATIONS, GALLERY, PROJECTS } from "./data";
 
 export type ProjectItem = {
+  id?: string;
   title: string;
   description: string;
   tech: string[];
   role?: string;
   impact?: string;
+  featured?: boolean;
   image?: string;
   demo?: string;
   github?: string;
@@ -37,7 +39,7 @@ export type PortfolioContent = {
   gallery: GalleryItem[];
 };
 
-export const CONTENT_STORAGE_KEY = "portfolio.content.v1";
+export const CONTENT_STORAGE_KEY = "portfolio.content.v2";
 export const CONTENT_UPDATED_EVENT = "portfolio-content-updated";
 
 export const DEFAULT_CONTENT: PortfolioContent = {
@@ -69,6 +71,7 @@ export function normalizeContent(input: unknown): PortfolioContent {
   const projects = asArray<ProjectItem>(data.projects, (raw) => {
     if (!raw || typeof raw !== "object") return null;
     return {
+      id: optStr(raw.id),
       title: str(raw.title, "Untitled project"),
       description: str(raw.description),
       tech: Array.isArray(raw.tech)
@@ -76,6 +79,7 @@ export function normalizeContent(input: unknown): PortfolioContent {
         : [],
       role: optStr(raw.role),
       impact: optStr(raw.impact),
+      featured: typeof raw.featured === "boolean" ? raw.featured : undefined,
       image: optStr(raw.image),
       demo: optStr(raw.demo),
       github: optStr(raw.github),

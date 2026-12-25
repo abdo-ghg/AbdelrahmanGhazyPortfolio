@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence, useScroll, useSpring } from "motion/react";
-import { Menu, X, Sparkles } from "lucide-react";
+import { Menu, X, Sparkles, Command } from "lucide-react";
 import { NAV_LINKS } from "./data";
+import { openDigitalTwin } from "./DigitalTwin";
 
 export function Nav() {
   const [open, setOpen] = useState(false);
@@ -52,12 +53,25 @@ export function Nav() {
               </a>
             ))}
           </nav>
-          <a
-            href="#contact"
-            className="hidden rounded-full bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow-crimson transition-transform hover:scale-105 lg:inline-flex"
-          >
-            Get in touch
-          </a>
+          <div className="hidden items-center gap-2 lg:flex">
+            <button
+              type="button"
+              onClick={() => openDigitalTwin()}
+              className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground"
+            >
+              <Command className="h-3.5 w-3.5 text-primary" />
+              Ask AI
+              <kbd className="rounded border border-white/15 bg-black/40 px-1.5 py-0.5 font-mono text-[10px]">
+                ⌘K
+              </kbd>
+            </button>
+            <a
+              href="#contact"
+              className="inline-flex rounded-full bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow-crimson transition-transform hover:scale-105"
+            >
+              Get in touch
+            </a>
+          </div>
           <button
             aria-label="Menu"
             onClick={() => setOpen((v) => !v)}

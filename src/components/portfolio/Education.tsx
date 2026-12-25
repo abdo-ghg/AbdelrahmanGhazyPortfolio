@@ -22,20 +22,24 @@ export function Education() {
             Ain Shams University
           </h3>
           <p className="mt-2 text-muted-foreground">
-            Faculty of Computer Science and Artificial Intelligence
+            Faculty of Computer &amp; Information Sciences
           </p>
           <div className="mt-6 space-y-3 text-sm">
             <div className="flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3">
               <span className="text-muted-foreground">Degree</span>
-              <span className="font-medium">Bachelor's</span>
-            </div>
-            <div className="flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3">
-              <span className="text-muted-foreground">Program</span>
-              <span className="font-medium">Computer Science & AI</span>
+              <span className="font-medium">B.Sc. Computer Science (AI)</span>
             </div>
             <div className="flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3">
               <span className="text-muted-foreground">Graduation</span>
-              <span className="font-medium">Expected</span>
+              <span className="font-medium">Expected Jun 2027</span>
+            </div>
+            <div className="flex items-center justify-between gap-4 rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3">
+              <span className="text-muted-foreground">Senior Thesis</span>
+              <span className="text-right font-medium">VentureForge (Multi-Agent AI)</span>
+            </div>
+            <div className="flex items-center justify-between gap-4 rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3">
+              <span className="text-muted-foreground">AUC English</span>
+              <span className="text-right font-medium">440 hours (SCE)</span>
             </div>
           </div>
         </motion.div>

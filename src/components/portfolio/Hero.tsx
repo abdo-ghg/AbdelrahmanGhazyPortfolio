@@ -1,9 +1,10 @@
 import { motion, useMotionValue, useSpring, useTransform } from "motion/react";
 import { useEffect } from "react";
-import { ArrowRight, Download, Mail } from "lucide-react";
+import { ArrowRight, Download, Mail, Sparkles } from "lucide-react";
 import { Particles } from "./Particles";
 import { CV_URL, PROFILE_IMAGE } from "./assets";
 import { useContent } from "./useContent";
+import { openDigitalTwin } from "./DigitalTwin";
 
 export function Hero() {
   const { profileImage } = useContent();
@@ -64,7 +65,7 @@ export function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary/70 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
             </span>
-            Available for AI/ML opportunities
+            IEEE AI &amp; ML Committee Head · Open to Research &amp; AI Roles
           </motion.div>
 
           <motion.h1
@@ -73,18 +74,10 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="text-balance text-5xl font-semibold leading-[1.02] tracking-tight sm:text-6xl md:text-7xl lg:text-[5.5rem]"
           >
-            Abdelrahman Bakr Mabrouk Ghazy
-            <br className="hidden sm:block" />
+            Abdelrahman
+            <br />
             <span className="text-gradient animate-gradient">Bakr Ghazy</span>
           </motion.h1>
-
-          <motion.div
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.25 }}
-            className="mt-3 text-sm text-muted-foreground"
-          >
-          </motion.div>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -92,7 +85,7 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.2 }}
             className="mt-6 text-lg font-medium text-foreground/90 sm:text-xl"
           >
-            AI Engineer · Machine Learning Engineer · Data Scientist · Software Engineer
+            AI Engineer · Multi-Agent &amp; LLM Systems · Machine Learning Researcher
           </motion.p>
 
           <motion.p
@@ -101,8 +94,8 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.3 }}
             className="mt-5 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg"
           >
-            Passionate about building AI systems, machine learning applications, LLM-powered
-            solutions, and data-driven products that solve real-world business problems.
+            Building multi-agent AI platforms, Hybrid RAG systems, computer vision pipelines,
+            and production ML products — from Kaggle 1st-place research to deployed applications.
           </motion.p>
 
           <motion.div
@@ -120,6 +113,17 @@ export function Hero() {
               <Download className="h-4 w-4" />
               Download CV
             </a>
+            <button
+              type="button"
+              onClick={() => openDigitalTwin()}
+              className="group inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-5 py-3 text-sm font-medium text-foreground backdrop-blur transition-all hover:border-primary/70 hover:bg-primary/20"
+            >
+              <Sparkles className="h-4 w-4 text-primary" />
+              Ask my AI Twin
+              <kbd className="ml-1 hidden rounded border border-white/15 bg-black/40 px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground sm:inline-block">
+                ⌘K
+              </kbd>
+            </button>
             <a
               href="#projects"
               className="group inline-flex items-center gap-2 rounded-full glass px-5 py-3 text-sm font-medium text-foreground transition-all hover:bg-white/10"
@@ -201,21 +205,21 @@ export function Hero() {
             transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
             className="absolute -left-6 top-10 rounded-full glass px-3 py-1.5 text-xs text-muted-foreground shadow-lg"
           >
-            PyTorch · TensorFlow
+            Multi-Agent · LangGraph
           </motion.div>
           <motion.div
             animate={{ y: [0, 10, 0] }}
             transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
             className="absolute -right-4 bottom-16 rounded-full glass px-3 py-1.5 text-xs text-muted-foreground shadow-lg"
           >
-            LLMs · RAG
+            Hybrid RAG · LLMs
           </motion.div>
           <motion.div
             animate={{ y: [0, -8, 0] }}
             transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
             className="absolute -bottom-4 left-8 rounded-full glass px-3 py-1.5 text-xs text-muted-foreground shadow-lg"
           >
-            Vision Transformers
+            PyTorch · Vision Transformers
           </motion.div>
         </motion.div>
       </div>
