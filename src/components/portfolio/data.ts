@@ -17,9 +17,6 @@ import {
   IEEE_TECHNICAL_IMAGE,
   MAHARA_CERT_IMAGE,
   MAHARA_CERT_PDF,
-  NASA_CERT_IMAGE,
-  NASA_CERT_PDF,
-  NASA_POSTER,
   NTI_CERT_IMAGE,
   PROFILE_IMAGE,
   ROBOTECH_CERT_IMAGE,
@@ -285,13 +282,6 @@ export const CERTIFICATIONS = [
     link: "https://abdelrahmanghazy.tech",
   },
   {
-    title: "NASA International Space Apps Challenge — Cairo Local Lead",
-    issuer: "NASA Space Apps Challenge",
-    date: "2026",
-    image: NASA_CERT_IMAGE,
-    link: NASA_CERT_PDF,
-  },
-  {
     title: "Machine Learning for Data Analysis (Score 95%, 90 hrs)",
     issuer: "NTI · National Telecommunication Institute",
     date: "August 2025",
@@ -323,8 +313,6 @@ export const CERTIFICATIONS = [
 
 export const GALLERY: { label: string; image?: string }[] = [
   { label: "Portrait", image: PROFILE_IMAGE },
-  { label: "NASA Space Apps — Team Orbit5", image: NASA_POSTER },
-  { label: "NASA Space Apps Certificate", image: NASA_CERT_IMAGE },
   { label: "Machine Learning for Data Analysis — NTI", image: NTI_CERT_IMAGE },
   { label: "RoboTech Summer Training", image: ROBOTECH_TRAINING_IMAGE },
   { label: "Python Programming Basics — ITI", image: MAHARA_CERT_IMAGE },

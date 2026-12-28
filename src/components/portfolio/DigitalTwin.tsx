@@ -241,7 +241,6 @@ const KNOWLEDGE_BASE: KnowledgeChunk[] = [
       "un",
       "habitat",
       "wuf12",
-      "nasa",
       "innovegypt",
       "nti",
       "depi",
@@ -249,7 +248,7 @@ const KNOWLEDGE_BASE: KnowledgeChunk[] = [
     summary:
       "Final-year B.Sc. Computer Science (AI Major) student at Ain Shams University (Expected Jun 2027) with 440 hours of formal academic English training at AUC School of Continuing Education.",
     highlights: [
-      "Winner at InnovEgypt Summer 2026 (TIEC, 45 hrs) & iSpark 2024; Cairo Local Lead, NASA Space Apps Challenge 2026.",
+      "Winner at InnovEgypt Summer 2026 (TIEC, 45 hrs) & iSpark 2024.",
       "UN-Habitat World Urban Forum (WUF12) Volunteer (Nov 2024) & NTI Machine Learning for Data Analysis (95%, 90 hrs, Aug 2025).",
     ],
     citation: {

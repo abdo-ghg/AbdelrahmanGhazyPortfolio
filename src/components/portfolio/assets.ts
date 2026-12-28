@@ -3,9 +3,6 @@ const mediaUrl = (fileName: string) => `/media/${fileName}`;
 // These files are stored in public/media and resolve reliably in the running app.
 export const CV_URL = mediaUrl("cv.pdf");
 export const PROFILE_IMAGE = mediaUrl("profile.jpg");
-export const NASA_POSTER = mediaUrl("nasa-space-apps-poster.png");
-export const NASA_CERT_IMAGE = mediaUrl("nasa-certificate.jpg");
-export const NASA_CERT_PDF = mediaUrl("nasa-certificate.pdf");
 export const MAHARA_CERT_IMAGE = mediaUrl("mahara-certificate.png");
 export const MAHARA_CERT_PDF = mediaUrl("course-certificate.pdf");
 export const NTI_CERT_IMAGE = mediaUrl("nti-certificate.png");

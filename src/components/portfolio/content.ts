@@ -39,7 +39,7 @@ export type PortfolioContent = {
   gallery: GalleryItem[];
 };
 
-export const CONTENT_STORAGE_KEY = "portfolio.content.v2";
+export const CONTENT_STORAGE_KEY = "portfolio.content.v3";
 export const CONTENT_UPDATED_EVENT = "portfolio-content-updated";
 
 export const DEFAULT_CONTENT: PortfolioContent = {
